@@ -7,7 +7,7 @@ No network access, no reads outside this repository, fully deterministic.
 
 import os
 
-SENTENCE = "Award a new badge at every 7-day check-in streak and show the next badge one day away on the profile, so each daily check-in visibly mints progress toward a badge."
+SENTENCE = "Award a new badge at every 7-day check-in streak and show a '1 day to go' countdown to the next badge on the profile, because check-ins spike when the reward is visibly one day away."
 
 # Competition gate: the entry must be one sentence, 1-240 characters (UTF-8).
 MIN_LEN = 1
